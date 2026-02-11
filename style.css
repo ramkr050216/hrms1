@@ -1,0 +1,72 @@
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #34495e;
+    --accent-color: #3498db;
+    --bg-light: #f8f9fa;
+}
+
+body {
+    background-color: var(--bg-light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    background-color: var(--primary-color) !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    margin-bottom: 2rem;
+}
+
+.card-header {
+    background-color: white;
+    border-bottom: 2px solid var(--bg-light);
+    font-weight: 600;
+    color: var(--primary-color);
+    padding: 1.25rem;
+}
+
+.btn-primary {
+    background-color: var(--accent-color);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+.table thead {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.alert {
+    border-radius: 8px;
+    margin-top: 1rem;
+}
+
+.sidebar-sticky {
+    padding-top: 2rem;
+}
+
+.container-main {
+    padding-top: 2rem;
+    padding-bottom: 5rem;
+}
+
+.badge-present {
+    background-color: #2ecc71;
+}
+
+.badge-absent {
+    background-color: #e74c3c;
+}
